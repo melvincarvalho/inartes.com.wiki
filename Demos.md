@@ -1,12 +1,12 @@
-# Tip : Use left and right arrow keys to scroll
+## Tip : Use left and right arrow keys to scroll
 
-## Literature
+### Literature
 [Dante's Inferno](http://inartes.com/?contentURI=https:%2F%2Finartes.databox.me%2FPublic%2Fdante%2Finferno-01%23001)
 
-## Visible
+### Visible
 
 [Perfect Loops](http://ld/inartes.com/?contentURI=https:%2F%2Finartes.databox.me%2FPublic%2Fvisible%2Fperfectloops%2Fperfectloops-01%23001)
 
-## Audible
+### Audible
 
-## Video
+### Video
