@@ -15,6 +15,8 @@
 
 [Creature Comforts](http://inartes.com/?contentURI=https:%2F%2Finartes.databox.me%2FPublic%2Fvideo%2Faction%2Fcreaturecomforts-01%23001)
 
+[JavaScript Design Patterns](http://inartes.com/?contentURI=https:%2F%2Finartes.databox.me%2FPublic%2Fvideo%2Fprogramming%2Fjavascript%2Fudacity%23001)
+
 ## Create your own
 
 [Create](Create)
