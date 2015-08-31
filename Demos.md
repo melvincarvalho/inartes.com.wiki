@@ -1,4 +1,3 @@
-## Tip : Use left and right arrow keys to move through content
 
 ### Literature
 [Dante's Inferno](http://inartes.com/?contentURI=https:%2F%2Finartes.databox.me%2FPublic%2Fdante%2Finferno-01%23001)
@@ -20,3 +19,5 @@
 ## Create your own
 
 [Create](Create)
+
+### Tip : Use left and right arrow keys to move through content
